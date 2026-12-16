@@ -1,0 +1,3 @@
+CSV witnesses OK: 5996
+odd n sample (every 37th odd) up to 450000: max j 34
+random prime and prime-power sample: max j 7

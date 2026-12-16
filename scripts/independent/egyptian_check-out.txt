@@ -1,0 +1,14 @@
+divisors of M0 up to 75: 49 sum of reciprocals: 4.2777036158286155
+all integers in [ 15999985 , 129729600 ] reachable: True
+prime extensions cover all residues
+total rise: 0.7270345328385723 < 0.73: True
+first-row cost at d=6001: 0.6537430452910067
+other-row cost at Y= 35294117.63529412 : 0.33181778847469845
+1+1.2762/log Y = 1.0734324955669785
+prod 11..37 /13440 = 2629229.7813244048
+F bound K=85: 6.299432
+F bound K=150: 7.109758
+d=3e+09 K=85: stabilizer err 0.2158, h>= 0.784 Y/logY, square 0.0186, shared 0.1029, small 0.0157, w=77.08
+d=6e+10 K=150: stabilizer err 0.0970, h>= 0.903 Y/logY, square 0.0073, shared 0.0367, small 0.0075, w=141.42
+d=4e+13 K=400: stabilizer err 0.0128, h>= 0.987 Y/logY, square 0.0008, shared 0.0017, small 0.0015, w=562.34
+last row large-prime bound at K=400: 0.7925844001749158

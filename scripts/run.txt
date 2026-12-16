@@ -1,0 +1,6 @@
+Base interval OK
+Prime extensions OK
+Harmonic bound OK for K=85
+Harmonic bound OK for K=150
+Small odd integers 222000 max j 165
+Odd prime powers 144454631 max j 69 failures 0
