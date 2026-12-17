@@ -2,6 +2,8 @@
 
 Research note, 16 December 2026 · [PDF](egyptian-second-largest-denominator.pdf) · [LaTeX source](egyptian-second-largest-denominator.tex)
 
+DOI: [10.5281/zenodo.25310050](https://doi.org/10.5281/zenodo.25310050)
+
 **Draft. The arguments have not been peer reviewed.**
 
 ## Credit
@@ -63,3 +65,7 @@ g++ -std=c++17 -O3 -fopenmp verify.cpp -o verify && ./verify
 python3 independent/egyptian_check.py
 python3 independent/egyptian_finite_check.py martin_shi_witnesses.csv
 ```
+
+## Cite
+
+Nicholas Perry, *The second-largest denominator in an Egyptian fraction for 1*, research note, Zenodo, 2026. doi:[10.5281/zenodo.25310050](https://doi.org/10.5281/zenodo.25310050)
